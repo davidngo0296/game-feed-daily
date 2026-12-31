@@ -1,0 +1,151 @@
+{
+  "days": [
+    {
+      "date": "2026-12-31",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@PlayAstrocade",
+          "url": "https://x.com/PlayAstrocade/status/2138108286968991958",
+          "date": "2026-12-30 10:01 ICT",
+          "likes": 48,
+          "reposts": 1,
+          "bookmarks": 6,
+          "topics": [
+            "competitors & launches",
+            "AI game generation",
+            "social gaming & feeds"
+          ],
+          "text": "Presenting: Astrocade Wrapped 2026💜\n\n- 15M+ monthly active players\n- 350M+ plays every month \n- 100,000+ games \n\nNow it's your turn: share your Astrocade Creator Wrapped below👇 https://t.co/WkSOvTCtZI"
+        },
+        {
+          "rank": 2,
+          "author": "@CeloAlze",
+          "url": "https://x.com/CeloAlze/status/2138019899083555021",
+          "date": "2026-12-30 04:10 ICT",
+          "likes": 37,
+          "reposts": 2,
+          "bookmarks": 19,
+          "topics": [
+            "competitors & launches",
+            "monetization & creator economy",
+            "viral distribution"
+          ],
+          "text": "Roblox Everywhere is rolling out. Creators can publish games as standalone apps on PC, mobile, and console. Cross-play enabled by default. In-browser Chrome play by end of 2026. Offline modes in 2027. Wallet starts daily real-currency payouts for eligible US creators 18+. https://t.co/GIO8z8SyoX"
+        },
+        {
+          "rank": 3,
+          "author": "@floweemark",
+          "url": "https://x.com/floweemark/status/2137845288282763462",
+          "date": "2026-12-29 16:36 ICT",
+          "likes": 2,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "AI game generation",
+            "competitors & launches",
+            "UGC & remixing"
+          ],
+          "text": "roblox build is rolling out in the us now\n\nyou type the game idea, agents build the world, scripts, music and ui. no studio needed to start\n\npublished games are 16+ for now, global rollout is planned for 2027\n#Roblox #gamedev\nhttps://t.co/MdCuKcWPZ1"
+        },
+        {
+          "rank": 4,
+          "author": "@Dirk_mp4",
+          "url": "https://x.com/Dirk_mp4/status/2138381637176229950",
+          "date": "2026-12-31 04:08 ICT",
+          "likes": 693,
+          "reposts": 45,
+          "bookmarks": 218,
+          "topics": [
+            "AI game generation",
+            "monetization & creator economy",
+            "competitors & launches"
+          ],
+          "text": "🚨 Asmongold ANNOUNCES \"AI Game Jam\" where people will be able to submit their AI Games to present them with possible Cash Prizes 💰 \n\n🏆 1st Place: $50,000\n🥈 2nd Place: $25,000\n🥉 3rd Place: $15,000\n👨 Judges Choice: $10,000\n🏅 BEST CREATOR GAME: 5,000 Gifted Subs https://t.co/uWjMBv8SQw"
+        },
+        {
+          "rank": 5,
+          "author": "@SparkZhao63090",
+          "url": "https://x.com/SparkZhao63090/status/2137840814306816045",
+          "date": "2026-12-29 16:19 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "image-to-3D avatars"
+          ],
+          "text": "I've been experimenting with AI 3D characters for Nook, and I'm stuck.\n\nSharing how far I got, so people on the same path can see the results. I'd also really like some guidance from anyone who's already been through this.\n\nI don't need a super high-precision 3D character or digital human. I need a user to upload a photo, get a generated 3D avatar that still looks recognisably like them, and have it do some everyday things.\n\nI thought that would be pretty simple. It really isn't.\nI tried Hitem3D for image-to-3D generation. The head and shoulders stayed closer to her face. The full-body version changed her features, so the likeness dropped.\n\nThen I used Make-It-Animatable and Mixamo to rig her. She can walk, sit, talk and drink now, but the movement still doesn't look natural. The trousers stretched between the legs, and the cup missed her lips.\n\nI also tested MetaPerson, MPFB, Gaussian-VRM and OmniFaceRig, and looked at LHM++ and MetaHuman.\nI'm still stuck on keeping a recognisable likeness in full-body 3D reconstruction, getting natural everyday movement, and making facial expressions that don't feel dead. It also has to work for different users, in a browser game, without costing a fortune.\n\nIf you've worked on AI 3D characters, rigging, animation or digital humans, I'd really like to hear what worked for you, and what didn't."
+        },
+        {
+          "rank": 6,
+          "author": "@hsianghui",
+          "url": "https://x.com/hsianghui/status/2137864131495813211",
+          "date": "2026-12-29 17:51 ICT",
+          "likes": 104,
+          "reposts": 8,
+          "bookmarks": 185,
+          "topics": [
+            "image-to-3D avatars"
+          ],
+          "text": "TripoSG is an open-source image-to-3D model from VAST AI Research: a 1.5B rectified flow transformer with an SDF-based VAE, trained on 2 million curated image-SDF pairs. It turns a photo or scribble into a .glb mesh on an 8GB CUDA GPU. MIT licensed.\n\nhttps://t.co/VGV3iRMipN"
+        },
+        {
+          "rank": 7,
+          "author": "@samsom32450",
+          "url": "https://x.com/samsom32450/status/2138145406089568504",
+          "date": "2026-12-30 12:29 ICT",
+          "likes": 7,
+          "reposts": 1,
+          "bookmarks": 3,
+          "topics": [
+            "monetization & creator economy",
+            "web & mobile 3D engines"
+          ],
+          "text": "MEET VIVERSE.\n\nThis is more interesting than another platform that only pays creators when ads appear around their content.\n\nHTC is building a creator economy where games, videos, web apps and interactive experiences can earn money based on actual audience engagement.\n\nWHAT MAKES IT USEFUL:\n\n→ Earn $2 per 1,000 unique viewers who play, watch or interact for at least 30 seconds.\n\n→ Earn up to another $10 per 1,000 viewers through qualifying repeat plays within 30 days.\n\n→ Reach a maximum published rate of $12 per 1,000 unique viewers over that period.\n\n→ No minimum follower count or play count to enroll.\n\n→ Keep ownership of your content.\n\n→ Publish non-exclusively. You can keep uploading to other platforms.\n\n→ Cash out when your balance reaches $50 USD.\n\nWHAT CAN YOU PUBLISH?\n\n→ MP4 videos.\n\n→ Unity WebGL games.\n\n→ Godot web builds.\n\n→ Three.js experiences.\n\n→ React apps and web applications.\n\n→ Interactive 3D worlds and immersive art.\n\nTHE REAL CREATOR WORKFLOW:\n\nImagine you're a developer who has built a small browser game.\n\nInstead of relying only on donations or hoping a publisher discovers it:\n\n1. Enroll in the VIVERSE Partner Program.\n2. Upload your web-ready game.\n3. Publish it on VIVERSE.\n4. Share the experience with your audience.\n5. Track unique viewers and engagement time.\n6. Earn from qualifying plays and repeat visits.\n7. Cash out after reaching the $50 threshold.\n\nTHE INTERESTING PART:\n\nYou don't have to be a traditional video creator.\n\nA developer can monetize a browser game. An artist can publish an interactive 3D world. A creator can upload videos. A web developer can publish an app.\n\nThe same program supports several types of digital content.\n\nWHY DEVELOPERS AND CREATORS SHOULD PAY ATTENTION:\n\nMost platforms monetize attention through advertising.\n\nVIVERSE is experimenting with a different model: paying creators according to real engagement with the content itself.\n\nThat could make an existing game, open-source project or interactive web experience another potential source of revenue.\n\nIMPORTANT:\n\nThe $2 rate requires at least 30 seconds of engagement from unique viewers. Repeat-play bonuses are subject to the program's rules. Enrollment requires approval, users must be 18+, and payment eligibility depends on residence and payout requirements.\n\nIndonesia is included in VIVERSE's published eligible-country documentation.\n\nA genuinely interesting alternative for indie developers, game creators, 3D artists and web builders."
+        },
+        {
+          "rank": 8,
+          "author": "@goldybin",
+          "url": "https://x.com/goldybin/status/2137821356636942389",
+          "date": "2026-12-29 15:01 ICT",
+          "likes": 470,
+          "reposts": 13,
+          "bookmarks": 44,
+          "topics": [
+            "AI game generation",
+            "competitors & launches"
+          ],
+          "text": "The new Code Maestro is out, and it's a major update.\n\nLive editing: play your game and say what to change.\nYouTube Playables: make full games in the same chat.\nPipeline: use ours, or plug it into yours.\n\nWhich one would you try first? https://t.co/bxTZDN359e"
+        },
+        {
+          "rank": 9,
+          "author": "@ektelligence",
+          "url": "https://x.com/ektelligence/status/2137914947170685301",
+          "date": "2026-12-29 21:13 ICT",
+          "likes": 1004,
+          "reposts": 83,
+          "bookmarks": 756,
+          "topics": [
+            "AI game generation",
+            "web & mobile 3D engines"
+          ],
+          "text": "Opus 5.6 + Blender + Three.js\n\n6 hours of work\n\nRecreated New York City as a game💀\n\nplay it here - https://t.co/RFuNgewZOF https://t.co/X3gN7nAvqD"
+        },
+        {
+          "rank": 10,
+          "author": "@marunagee",
+          "url": "https://x.com/marunagee/status/2137910590362501245",
+          "date": "2026-12-29 20:56 ICT",
+          "likes": 0,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "social gaming & feeds",
+            "viral distribution"
+          ],
+          "text": "A playable feed, not a video feed.\n\nIn a desktop test, drawing worked without signing in. One click switched to Sudoku.\n\nThe detail I like most: click the game's title and you get an Original app button and a Creator profile. Discovery doesn't have to end inside the feed. https://t.co/iV616TpZXa https://t.co/v6tXD7rx2s"
+        }
+      ]
+    }
+  ]
+}
