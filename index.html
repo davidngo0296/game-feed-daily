@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Games &amp; Playable Feeds: Daily Top 10 X Posts</title>
+  <meta name="description" content="Daily Top 10 X posts on image-to-3D avatars, AI game generation, UGC remixing, playable social feeds, and creator monetization.">
+  <link rel="canonical" href="https://davidngo0296.github.io/game-feed-daily/">
+  <link rel="alternate" type="application/json" href="data.json" title="JSON archive">
+  <link rel="alternate" type="text/markdown" href="feed.md" title="Markdown feed">
+  <style>
+
+:root {
+  color-scheme: light;
+  --bg: #f3efe6;
+  --surface: #fffdf8;
+  --ink: #1c1915;
+  --muted: #5e584e;
+  --line: #e0d6c6;
+  --accent: #b8431f;
+  --accent-ink: #fff8f4;
+  --chip: #efe4d4;
+  --glow: rgba(184, 67, 31, 0.14);
+  --shadow: 0 1px 0 rgba(28, 25, 21, 0.04), 0 16px 40px rgba(80, 52, 24, 0.06);
+  --serif: "Iowan Old Style", Palatino, "Palatino Linotype", "Liberation Serif", Georgia, serif;
+  --sans: "Avenir Next", "Segoe UI", "Liberation Sans", "Noto Sans", sans-serif;
+  --mono: "JetBrains Mono", "Cascadia Code", ui-monospace, "Liberation Mono", monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #12110f;
+    --surface: #1c1a17;
+    --ink: #f4efe6;
+    --muted: #b7ae9f;
+    --line: #3a342c;
+    --accent: #e08a5c;
+    --accent-ink: #1a100c;
+    --chip: #2c261f;
+    --glow: rgba(224, 138, 92, 0.16);
+    --shadow: 0 1px 0 rgba(255, 247, 237, 0.04), 0 16px 40px rgba(0, 0, 0, 0.35);
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(980px 420px at 0% -10%, var(--glow), transparent 55%),
+    var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+}
+::selection { background: var(--accent); color: var(--accent-ink); }
+a { color: var(--accent); text-underline-offset: 0.16em; }
+a:visited { color: var(--accent); }
+.skip {
+  position: absolute;
+  left: 0.75rem;
+  top: -3.5rem;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 0.4rem 0.7rem;
+  border-radius: 8px;
+  z-index: 3;
+}
+.skip:focus { top: 0.75rem; }
+.wrap {
+  width: min(1120px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+.site-header { padding: 2.4rem 0 1.4rem; }
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.55rem;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.eyebrow a { color: inherit; text-decoration: none; }
+.eyebrow a:hover { text-decoration: underline; }
+.mark { flex: none; display: block; }
+h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.85rem, 4vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+.lede {
+  max-width: 42rem;
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+.machine-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1.15rem;
+}
+.machine-links a {
+  display: inline-flex;
+  align-items: center;
+  background: var(--ink);
+  color: var(--bg);
+  text-decoration: none;
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.48rem 0.85rem;
+  border-radius: 999px;
+}
+.machine-links a:hover { background: var(--accent); color: var(--accent-ink); }
+.machine-hint {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  padding-bottom: 2.5rem;
+}
+.aside {
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 0.9rem 0.9rem 1rem;
+  box-shadow: var(--shadow);
+}
+.panel h2 {
+  margin: 0 0 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.picker { display: none; margin-bottom: 0.85rem; }
+html.js .picker { display: block; }
+.picker label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+select {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0.45rem 0.55rem;
+}
+.day-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 11rem;
+  overflow: auto;
+}
+.day-nav a {
+  display: block;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 0.32rem 0.45rem;
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.day-nav a:hover { background: var(--chip); }
+.day-nav a[aria-current="date"] { background: var(--chip); font-weight: 700; }
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+.swatch {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 4px;
+  background: var(--accent);
+  display: inline-block;
+}
+.calendar {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-top: 0.35rem;
+}
+.calendar + .calendar { margin-top: 1rem; }
+.calendar caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  padding-bottom: 0.35rem;
+}
+.calendar th {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 0.15rem 0 0.3rem;
+  text-align: center;
+}
+.calendar td { text-align: center; padding: 2px; height: 2.15rem; }
+.cal-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.95rem;
+  border-radius: 8px;
+  color: var(--muted);
+  text-decoration: none;
+  font-variant-numeric: tabular-nums;
+}
+a.cal-day.has-posts {
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 700;
+}
+a.cal-day.has-posts:hover { filter: brightness(1.08); }
+a.cal-day[aria-current="date"] {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.noscript-note {
+  margin: 0 0 1rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--chip);
+  border-radius: 12px;
+}
+.day-panel { display: block; }
+html.js .day-panel { display: none; }
+html.js .day-panel.is-selected { display: block; }
+.day-panel { scroll-margin-top: 1rem; }
+.day-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 1rem;
+  margin-bottom: 0.9rem;
+}
+.day-header:has(.archive-name) {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem 1rem;
+}
+.day-header h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.day-count { margin: 0; color: var(--muted); }
+.day-files { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; margin: 0; }
+.archive-name { margin: 0; font-size: 0.92rem; }
+.post-list { display: flex; flex-direction: column; gap: 0.9rem; }
+.post {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.05rem 1.15rem 1.15rem;
+  box-shadow: var(--shadow);
+}
+.post-head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.35rem 0.9rem;
+  align-items: center;
+}
+.rank { margin: 0; min-width: 3.4rem; }
+.rank-label {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.rank-num {
+  font-family: var(--serif);
+  font-size: 1.95rem;
+  line-height: 1;
+  color: var(--accent);
+}
+.author { margin: 0; font-size: 1.08rem; font-weight: 700; }
+.author a { color: var(--ink); text-decoration: none; }
+.author a:hover, .author a:focus-visible { text-decoration: underline; }
+.posted { margin: 0.12rem 0 0; color: var(--muted); font-size: 0.9rem; }
+.x-link {
+  justify-self: end;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.32rem 0.7rem;
+  white-space: nowrap;
+}
+.x-link:hover { background: var(--accent); color: var(--accent-ink); }
+.permalink {
+  margin: 0.75rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+}
+.permalink a { color: var(--muted); }
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.metrics strong { color: var(--ink); font-weight: 700; }
+.topic-label {
+  margin: 0.85rem 0 0;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0;
+}
+.topics li {
+  background: var(--chip);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.16rem 0.6rem;
+  font-size: 0.8rem;
+}
+.post-text {
+  margin: 0.9rem 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  margin: 0 0 1rem;
+}
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 1.15rem 0 2rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.site-footer p { margin: 0.2rem 0; }
+.empty {
+  background: var(--surface);
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  padding: 1rem;
+}
+a:focus-visible, select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; }
+  .aside { position: static; max-height: none; overflow: visible; }
+}
+@media (max-width: 560px) {
+  .post-head { grid-template-columns: auto minmax(0, 1fr); }
+  .x-link { grid-column: 1 / -1; justify-self: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+@media print {
+  body { background: white; color: black; }
+  .aside, .skip, .machine-links { display: none !important; }
+  .day-panel { display: block !important; }
+  .post, .panel { box-shadow: none; }
+}
+
+    html.js[data-day="2026-12-31"] .day-panel { display: none; }
+    html.js[data-day="2026-12-31"] #day-2026-12-31 { display: block; }
+  </style>
+  <script>document.documentElement.classList.add("js");(function(){var m=/^#day-(\d{4}-\d{2}-\d{2})$/.exec(location.hash);if(m)document.documentElement.setAttribute("data-day",m[1]);})();</script>
+</head>
+<body>
+  <a class="skip" href="#days">Skip to posts</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+        <rect x="4.5" y="4.5" width="23" height="23" rx="6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M16 10v12M10 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </svg> Daily archive</p>
+      <h1>AI Games &amp; Playable Feeds: Daily Top 10 X Posts</h1>
+      <p class="lede">Daily Top 10 X posts on image-to-3D avatars, AI game generation, UGC remixing, playable social feeds, and creator monetization.</p>
+      <nav class="machine-links" aria-label="Machine-readable files">
+        <a href="data.json">data.json</a>
+        <a href="feed.md">feed.md</a>
+      </nav>
+      <p class="machine-hint">data.json and feed.md are plain files for programmatic readers. This page’s HTML already includes every post in full.</p>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside class="aside">
+      <section class="panel" aria-labelledby="days-heading">
+        <h2 id="days-heading">Days</h2>
+            <div class="picker">
+              <label for="day-picker">Select a day</label>
+              <select id="day-picker">
+              <option value="2026-12-31" selected>2026-12-31 · 10 posts</option>
+              </select>
+            </div>
+          <nav class="day-nav" aria-label="Archived days">
+            <ul>
+            <li><a href="#day-2026-12-31" data-day-link="2026-12-31" aria-current="date">2026-12-31 · 10 posts</a></li>
+            </ul>
+          </nav>
+        <p class="legend">1 day archived.</p>
+      </section>
+      <section class="panel" aria-labelledby="cal-heading">
+        <h2 id="cal-heading">Calendar</h2>
+          <table class="calendar">
+            <caption>December 2026</caption>
+            <thead>
+              <tr><th scope="col"><abbr title="Sunday">Su</abbr></th><th scope="col"><abbr title="Monday">Mo</abbr></th><th scope="col"><abbr title="Tuesday">Tu</abbr></th><th scope="col"><abbr title="Wednesday">We</abbr></th><th scope="col"><abbr title="Thursday">Th</abbr></th><th scope="col"><abbr title="Friday">Fr</abbr></th><th scope="col"><abbr title="Saturday">Sa</abbr></th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="is-out"></td><td class="is-out"></td><td><span class="cal-day">1</span></td><td><span class="cal-day">2</span></td><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td></tr>
+              <tr><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td></tr>
+              <tr><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td><td><span class="cal-day">17</span></td><td><span class="cal-day">18</span></td><td><span class="cal-day">19</span></td></tr>
+              <tr><td><span class="cal-day">20</span></td><td><span class="cal-day">21</span></td><td><span class="cal-day">22</span></td><td><span class="cal-day">23</span></td><td><span class="cal-day">24</span></td><td><span class="cal-day">25</span></td><td><span class="cal-day">26</span></td></tr>
+              <tr><td><span class="cal-day">27</span></td><td><span class="cal-day">28</span></td><td><span class="cal-day">29</span></td><td><span class="cal-day">30</span></td><td><a class="cal-day has-posts" href="#day-2026-12-31" data-day-link="2026-12-31" aria-current="date" aria-label="December 31, 2026, has a top 10 list">31</a></td><td class="is-out"></td><td class="is-out"></td></tr>
+            </tbody>
+          </table>
+        <p class="legend"><span class="swatch" aria-hidden="true"></span> Date with a list</p>
+      </section>
+    </aside>
+    <main id="days">
+      <noscript>
+        <style>
+          .day-panel { display: block !important; }
+        </style>
+        <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
+      </noscript>
+        <section class="day-panel is-selected" id="day-2026-12-31" data-date="2026-12-31">
+          <header class="day-header">
+            <h2><time datetime="2026-12-31">2026-12-31</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2026-12-31.html">Day page</a><a href="days/2026-12-31.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2026-12-31-rank-1" data-rank="1" data-author="@PlayAstrocade" data-likes="48" data-reposts="1" data-bookmarks="6">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/PlayAstrocade/status/2138108286968991958">@PlayAstrocade</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T10:01:00+07:00">2026-12-30 10:01 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/PlayAstrocade/status/2138108286968991958">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/PlayAstrocade/status/2138108286968991958">https://x.com/PlayAstrocade/status/2138108286968991958</a></p>
+          <ul class="metrics">
+            <li><strong>48</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>6</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors &amp; launches</li>
+            <li>AI game generation</li>
+            <li>social gaming &amp; feeds</li>
+          </ul>
+          <div class="post-text">Presenting: Astrocade Wrapped 2026💜
+
+- 15M+ monthly active players
+- 350M+ plays every month 
+- 100,000+ games 
+
+Now it's your turn: share your Astrocade Creator Wrapped below👇 https://t.co/WkSOvTCtZI</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-2" data-rank="2" data-author="@CeloAlze" data-likes="37" data-reposts="2" data-bookmarks="19">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/CeloAlze/status/2138019899083555021">@CeloAlze</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T04:10:00+07:00">2026-12-30 04:10 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/CeloAlze/status/2138019899083555021">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/CeloAlze/status/2138019899083555021">https://x.com/CeloAlze/status/2138019899083555021</a></p>
+          <ul class="metrics">
+            <li><strong>37</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>19</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors &amp; launches</li>
+            <li>monetization &amp; creator economy</li>
+            <li>viral distribution</li>
+          </ul>
+          <div class="post-text">Roblox Everywhere is rolling out. Creators can publish games as standalone apps on PC, mobile, and console. Cross-play enabled by default. In-browser Chrome play by end of 2026. Offline modes in 2027. Wallet starts daily real-currency payouts for eligible US creators 18+. https://t.co/GIO8z8SyoX</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-3" data-rank="3" data-author="@floweemark" data-likes="2" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/floweemark/status/2137845288282763462">@floweemark</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T16:36:00+07:00">2026-12-29 16:36 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/floweemark/status/2137845288282763462">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/floweemark/status/2137845288282763462">https://x.com/floweemark/status/2137845288282763462</a></p>
+          <ul class="metrics">
+            <li><strong>2</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>AI game generation</li>
+            <li>competitors &amp; launches</li>
+            <li>UGC &amp; remixing</li>
+          </ul>
+          <div class="post-text">roblox build is rolling out in the us now
+
+you type the game idea, agents build the world, scripts, music and ui. no studio needed to start
+
+published games are 16+ for now, global rollout is planned for 2027
+#Roblox #gamedev
+https://t.co/MdCuKcWPZ1</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-4" data-rank="4" data-author="@Dirk_mp4" data-likes="693" data-reposts="45" data-bookmarks="218">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Dirk_mp4/status/2138381637176229950">@Dirk_mp4</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-31T04:08:00+07:00">2026-12-31 04:08 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Dirk_mp4/status/2138381637176229950">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Dirk_mp4/status/2138381637176229950">https://x.com/Dirk_mp4/status/2138381637176229950</a></p>
+          <ul class="metrics">
+            <li><strong>693</strong> likes</li>
+            <li><strong>45</strong> reposts</li>
+            <li><strong>218</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>AI game generation</li>
+            <li>monetization &amp; creator economy</li>
+            <li>competitors &amp; launches</li>
+          </ul>
+          <div class="post-text">🚨 Asmongold ANNOUNCES "AI Game Jam" where people will be able to submit their AI Games to present them with possible Cash Prizes 💰 
+
+🏆 1st Place: $50,000
+🥈 2nd Place: $25,000
+🥉 3rd Place: $15,000
+👨 Judges Choice: $10,000
+🏅 BEST CREATOR GAME: 5,000 Gifted Subs https://t.co/uWjMBv8SQw</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-5" data-rank="5" data-author="@SparkZhao63090" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/SparkZhao63090/status/2137840814306816045">@SparkZhao63090</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T16:19:00+07:00">2026-12-29 16:19 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/SparkZhao63090/status/2137840814306816045">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/SparkZhao63090/status/2137840814306816045">https://x.com/SparkZhao63090/status/2137840814306816045</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>image-to-3D avatars</li>
+          </ul>
+          <div class="post-text">I've been experimenting with AI 3D characters for Nook, and I'm stuck.
+
+Sharing how far I got, so people on the same path can see the results. I'd also really like some guidance from anyone who's already been through this.
+
+I don't need a super high-precision 3D character or digital human. I need a user to upload a photo, get a generated 3D avatar that still looks recognisably like them, and have it do some everyday things.
+
+I thought that would be pretty simple. It really isn't.
+I tried Hitem3D for image-to-3D generation. The head and shoulders stayed closer to her face. The full-body version changed her features, so the likeness dropped.
+
+Then I used Make-It-Animatable and Mixamo to rig her. She can walk, sit, talk and drink now, but the movement still doesn't look natural. The trousers stretched between the legs, and the cup missed her lips.
+
+I also tested MetaPerson, MPFB, Gaussian-VRM and OmniFaceRig, and looked at LHM++ and MetaHuman.
+I'm still stuck on keeping a recognisable likeness in full-body 3D reconstruction, getting natural everyday movement, and making facial expressions that don't feel dead. It also has to work for different users, in a browser game, without costing a fortune.
+
+If you've worked on AI 3D characters, rigging, animation or digital humans, I'd really like to hear what worked for you, and what didn't.</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-6" data-rank="6" data-author="@hsianghui" data-likes="104" data-reposts="8" data-bookmarks="185">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/hsianghui/status/2137864131495813211">@hsianghui</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T17:51:00+07:00">2026-12-29 17:51 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/hsianghui/status/2137864131495813211">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/hsianghui/status/2137864131495813211">https://x.com/hsianghui/status/2137864131495813211</a></p>
+          <ul class="metrics">
+            <li><strong>104</strong> likes</li>
+            <li><strong>8</strong> reposts</li>
+            <li><strong>185</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>image-to-3D avatars</li>
+          </ul>
+          <div class="post-text">TripoSG is an open-source image-to-3D model from VAST AI Research: a 1.5B rectified flow transformer with an SDF-based VAE, trained on 2 million curated image-SDF pairs. It turns a photo or scribble into a .glb mesh on an 8GB CUDA GPU. MIT licensed.
+
+https://t.co/VGV3iRMipN</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-7" data-rank="7" data-author="@samsom32450" data-likes="7" data-reposts="1" data-bookmarks="3">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/samsom32450/status/2138145406089568504">@samsom32450</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-30T12:29:00+07:00">2026-12-30 12:29 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/samsom32450/status/2138145406089568504">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/samsom32450/status/2138145406089568504">https://x.com/samsom32450/status/2138145406089568504</a></p>
+          <ul class="metrics">
+            <li><strong>7</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>3</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>monetization &amp; creator economy</li>
+            <li>web &amp; mobile 3D engines</li>
+          </ul>
+          <div class="post-text">MEET VIVERSE.
+
+This is more interesting than another platform that only pays creators when ads appear around their content.
+
+HTC is building a creator economy where games, videos, web apps and interactive experiences can earn money based on actual audience engagement.
+
+WHAT MAKES IT USEFUL:
+
+→ Earn $2 per 1,000 unique viewers who play, watch or interact for at least 30 seconds.
+
+→ Earn up to another $10 per 1,000 viewers through qualifying repeat plays within 30 days.
+
+→ Reach a maximum published rate of $12 per 1,000 unique viewers over that period.
+
+→ No minimum follower count or play count to enroll.
+
+→ Keep ownership of your content.
+
+→ Publish non-exclusively. You can keep uploading to other platforms.
+
+→ Cash out when your balance reaches $50 USD.
+
+WHAT CAN YOU PUBLISH?
+
+→ MP4 videos.
+
+→ Unity WebGL games.
+
+→ Godot web builds.
+
+→ Three.js experiences.
+
+→ React apps and web applications.
+
+→ Interactive 3D worlds and immersive art.
+
+THE REAL CREATOR WORKFLOW:
+
+Imagine you're a developer who has built a small browser game.
+
+Instead of relying only on donations or hoping a publisher discovers it:
+
+1. Enroll in the VIVERSE Partner Program.
+2. Upload your web-ready game.
+3. Publish it on VIVERSE.
+4. Share the experience with your audience.
+5. Track unique viewers and engagement time.
+6. Earn from qualifying plays and repeat visits.
+7. Cash out after reaching the $50 threshold.
+
+THE INTERESTING PART:
+
+You don't have to be a traditional video creator.
+
+A developer can monetize a browser game. An artist can publish an interactive 3D world. A creator can upload videos. A web developer can publish an app.
+
+The same program supports several types of digital content.
+
+WHY DEVELOPERS AND CREATORS SHOULD PAY ATTENTION:
+
+Most platforms monetize attention through advertising.
+
+VIVERSE is experimenting with a different model: paying creators according to real engagement with the content itself.
+
+That could make an existing game, open-source project or interactive web experience another potential source of revenue.
+
+IMPORTANT:
+
+The $2 rate requires at least 30 seconds of engagement from unique viewers. Repeat-play bonuses are subject to the program's rules. Enrollment requires approval, users must be 18+, and payment eligibility depends on residence and payout requirements.
+
+Indonesia is included in VIVERSE's published eligible-country documentation.
+
+A genuinely interesting alternative for indie developers, game creators, 3D artists and web builders.</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-8" data-rank="8" data-author="@goldybin" data-likes="470" data-reposts="13" data-bookmarks="44">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/goldybin/status/2137821356636942389">@goldybin</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T15:01:00+07:00">2026-12-29 15:01 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/goldybin/status/2137821356636942389">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/goldybin/status/2137821356636942389">https://x.com/goldybin/status/2137821356636942389</a></p>
+          <ul class="metrics">
+            <li><strong>470</strong> likes</li>
+            <li><strong>13</strong> reposts</li>
+            <li><strong>44</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>AI game generation</li>
+            <li>competitors &amp; launches</li>
+          </ul>
+          <div class="post-text">The new Code Maestro is out, and it's a major update.
+
+Live editing: play your game and say what to change.
+YouTube Playables: make full games in the same chat.
+Pipeline: use ours, or plug it into yours.
+
+Which one would you try first? https://t.co/bxTZDN359e</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-9" data-rank="9" data-author="@ektelligence" data-likes="1004" data-reposts="83" data-bookmarks="756">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/ektelligence/status/2137914947170685301">@ektelligence</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T21:13:00+07:00">2026-12-29 21:13 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/ektelligence/status/2137914947170685301">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/ektelligence/status/2137914947170685301">https://x.com/ektelligence/status/2137914947170685301</a></p>
+          <ul class="metrics">
+            <li><strong>1004</strong> likes</li>
+            <li><strong>83</strong> reposts</li>
+            <li><strong>756</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>AI game generation</li>
+            <li>web &amp; mobile 3D engines</li>
+          </ul>
+          <div class="post-text">Opus 5.6 + Blender + Three.js
+
+6 hours of work
+
+Recreated New York City as a game💀
+
+play it here - https://t.co/RFuNgewZOF https://t.co/X3gN7nAvqD</div>
+        </article>
+        <article class="post" id="post-2026-12-31-rank-10" data-rank="10" data-author="@marunagee" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/marunagee/status/2137910590362501245">@marunagee</a></h3>
+              <p class="posted">Posted <time datetime="2026-12-29T20:56:00+07:00">2026-12-29 20:56 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/marunagee/status/2137910590362501245">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/marunagee/status/2137910590362501245">https://x.com/marunagee/status/2137910590362501245</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>social gaming &amp; feeds</li>
+            <li>viral distribution</li>
+          </ul>
+          <div class="post-text">A playable feed, not a video feed.
+
+In a desktop test, drawing worked without signing in. One click switched to Sudoku.
+
+The detail I like most: click the game's title and you get an Original app button and a Creator profile. Discovery doesn't have to end inside the feed. https://t.co/iV616TpZXa https://t.co/v6tXD7rx2s</div>
+        </article>
+          </div>
+        </section>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Post text is reproduced verbatim from <a href="data.json">data.json</a>. Dates are Indochina Time (ICT, UTC+7).</p>
+      <p><a href="feed.md">feed.md</a> is the Markdown archive of the same posts.</p>
+    </div>
+  </footer>
+  <script>
+
+(function () {
+  "use strict";
+
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".day-panel"));
+  var links = Array.prototype.slice.call(document.querySelectorAll("[data-day-link]"));
+  var picker = document.getElementById("day-picker");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function dateFromHash() {
+    var match = /^#day-(\d{4}-\d{2}-\d{2})$/.exec(window.location.hash);
+    return match ? match[1] : "";
+  }
+
+  function known(date) {
+    return panels.some(function (panel) {
+      return panel.getAttribute("data-date") === date;
+    });
+  }
+
+  function selectDay(date, options) {
+    if (!known(date)) return;
+    document.documentElement.setAttribute("data-day", date);
+    panels.forEach(function (panel) {
+      panel.classList.toggle("is-selected", panel.getAttribute("data-date") === date);
+    });
+    links.forEach(function (link) {
+      var on = link.getAttribute("data-day-link") === date;
+      if (on) link.setAttribute("aria-current", "date");
+      else link.removeAttribute("aria-current");
+    });
+    if (picker && picker.value !== date) picker.value = date;
+    var nextHash = "#day-" + date;
+    if (options.history === "push" && window.location.hash !== nextHash) {
+      history.pushState({ date: date }, "", nextHash);
+    }
+    if (options.scroll) {
+      var current = document.getElementById("day-" + date);
+      if (current) {
+        current.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "start"
+        });
+      }
+    }
+  }
+
+  var hashed = dateFromHash();
+  var latest = panels.length ? panels[0].getAttribute("data-date") : "";
+  var initial = known(hashed) ? hashed : latest;
+  if (initial) selectDay(initial, { scroll: Boolean(hashed) && known(hashed), history: "none" });
+
+  document.addEventListener("click", function (event) {
+    var target = event.target;
+    if (!target || !target.closest) return;
+    var link = target.closest("[data-day-link]");
+    if (!link) return;
+    event.preventDefault();
+    selectDay(link.getAttribute("data-day-link"), { scroll: true, history: "push" });
+  });
+
+  if (picker) {
+    picker.addEventListener("change", function () {
+      selectDay(picker.value, { scroll: true, history: "push" });
+    });
+  }
+
+  window.addEventListener("hashchange", function () {
+    var date = dateFromHash();
+    if (known(date)) selectDay(date, { scroll: true, history: "none" });
+    else if (latest) selectDay(latest, { scroll: false, history: "none" });
+  });
+})();
+
+  </script>
+</body>
+</html>
