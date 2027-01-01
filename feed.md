@@ -10,7 +10,283 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2027-01-01](#2027-01-01)
 - [2026-12-31](#2026-12-31)
+
+## 2027-01-01
+
+- HTML: https://davidngo0296.github.io/game-feed-daily/days/2027-01-01.html
+- Markdown: https://davidngo0296.github.io/game-feed-daily/days/2027-01-01.md
+- Posts: 10
+
+### Rank 1 · @dhruvalgolakiya
+
+- Author: @dhruvalgolakiya
+- Link: https://x.com/dhruvalgolakiya/status/2138645918861668392
+- Date (ICT): 2026-12-31 21:38 ICT
+- Likes: 448
+- Reposts: 27
+- Bookmarks: 606
+- Topics: image-to-3D avatars, web & mobile 3D engines
+
+#### Full post text
+
+```text
+these 667 outfits don't exist
+
+no image-to-3d. no scans. every stitch is code, and the cloth physics is real
+
+every model is downloadable and importable https://t.co/fAaD6HcUdN
+```
+
+### Rank 2 · @xenovacom
+
+- Author: @xenovacom
+- Link: https://x.com/xenovacom/status/2138671536362168685
+- Date (ICT): 2026-12-31 23:20 ICT
+- Likes: 91
+- Reposts: 10
+- Bookmarks: 69
+- Topics: image-to-3D avatars, web & mobile 3D engines, competitors & launches
+
+#### Full post text
+
+```text
+Apple just released FLiTo, a fast one-step image-to-3D model! 🤯 It can even run 100% locally in your browser on WebGPU, powered by 🤗 Diffusers.js!
+
+Pick a photo, generate a 3D Gaussian splat, then export to .ply, .spz, .png or .mp4. No server required!
+
+Try it yourself! 👇 https://t.co/rYwlgn74SK
+```
+
+### Rank 3 · @MattBruenig
+
+- Author: @MattBruenig
+- Link: https://x.com/MattBruenig/status/2138720870327546255
+- Date (ICT): 2027-01-01 02:36 ICT
+- Likes: 197
+- Reposts: 2
+- Bookmarks: 29
+- Topics: AI game generation, monetization & creator economy
+
+#### Full post text
+
+```text
+Recreating a bunch of tablet/phone games for my kids to make them all offline-playable and no in-game purchases or other spam type nonsense. Single prompt on this one. Opus 5.6 working with an Astra 6.3 reviewer. https://t.co/immUsJY5M2
+```
+
+### Rank 4 · @RoundtableSpace
+
+- Author: @RoundtableSpace
+- Link: https://x.com/RoundtableSpace/status/2138715564617224340
+- Date (ICT): 2027-01-01 02:15 ICT
+- Likes: 60
+- Reposts: 2
+- Bookmarks: 68
+- Topics: AI game generation, web & mobile 3D engines
+
+#### Full post text
+
+```text
+Stop letting AI build your game from zero. These 20 free repos already did the hard part.
+
+MAKE IT LOOK GOOD
+
+1. Postprocessing: movie-style light and blur
+https://t.co/KiI9HlqKvf
+
+2. LYGIA: water, light and materials
+https://t.co/ux4gRnZPG0
+
+3. 00GameDevs VFX: explosions, lightning and magic
+https://t.co/Z8U84q5wTL
+
+4. WebGL Fluid Simulation: moving smoke and liquid
+https://t.co/xJFCTeXxPH
+
+BUILD THE WORLD
+
+5. WaveFunctionCollapse: makes maps for you
+https://t.co/v2P00eFfRA
+
+6. EZ-Tree: trees and forests
+https://t.co/QP8wekM1p7
+
+7. Procedural Terrains: mountains and land
+https://t.co/mpWF3sxTVG
+
+8. Spark: real places as 3D scenes
+https://t.co/CCUWh38yVW
+
+PICK YOUR ENGINE
+
+9. Three.js: 3D in the browser
+https://t.co/Z5S4oD6Wag
+
+10. Babylon.js: a full 3D engine
+https://t.co/E6wqDC7zBv
+
+11. PlayCanvas: web games for any device
+https://t.co/2J3XtsXf5H
+
+12. LittleJS: small 2D games
+https://t.co/wu0VBzLZoC
+
+13. Q1K3: a tiny shooter to learn from
+https://t.co/xOAPFlxFuK
+
+MAKE IT FEEL GOOD
+
+14. Rapier: crashes, gravity and physics
+https://t.co/bE7dyOicW5
+
+15. Camera Controls: smooth camera
+https://t.co/5ZqWneuoaN
+
+16. ZzFX: shots, jumps and explosions
+https://t.co/ZJKJ5OXe6l
+
+17. Anime.js: health bars and menus that move
+https://t.co/xx6sTiycWX
+
+18. nipplejs: a joystick for phones
+https://t.co/11oF0SkRxS
+
+SHARE IT
+
+19. Trystero: multiplayer without a server
+https://t.co/dvHZ9zJlnX
+
+20. vite-plugin-singlefile: your whole game in one file
+https://t.co/aPsSB2N0Fb
+
+Tell Claude which ones to use before it writes any code.
+
+BOOKMARK THIS
+```
+
+### Rank 5 · @broderickhigby
+
+- Author: @broderickhigby
+- Link: https://x.com/broderickhigby/status/2138437954804818228
+- Date (ICT): 2026-12-31 07:51 ICT
+- Likes: 54
+- Reposts: 2
+- Bookmarks: 39
+- Topics: AI game generation, viral distribution
+
+#### Full post text
+
+```text
+An actual super-fun vibe-coded game. Gameplay is like Star Wars Battlefront or Battlefield 3, legit enjoyable! https://t.co/ucpJw9zbao
+```
+
+### Rank 6 · @Midnight_Captl
+
+- Author: @Midnight_Captl
+- Link: https://x.com/Midnight_Captl/status/2138732107061178590
+- Date (ICT): 2027-01-01 03:20 ICT
+- Likes: 10
+- Reposts: 0
+- Bookmarks: 1
+- Topics: AI game generation, viral distribution
+
+#### Full post text
+
+```text
+@tszzl @thsottiaux you guys should be all over this. 
+
+@Asmongold is about to bring AI game creation to an enormous audience. @OpenAI should try to get involved as a support function to help it blow up even more https://t.co/Rvz0glgN4T https://t.co/3SW7SGDFSq
+```
+
+### Rank 7 · @Larroy77
+
+- Author: @Larroy77
+- Link: https://x.com/Larroy77/status/2138668128926044545
+- Date (ICT): 2026-12-31 23:06 ICT
+- Likes: 24
+- Reposts: 1
+- Bookmarks: 3
+- Topics: UGC & remixing, monetization & creator economy, viral distribution
+
+#### Full post text
+
+```text
+Looking to hire top Roblox thumbnail artists for Fortnite (UEFN).
+
+Willing to pay 2x your normal rate.
+
+With AI, making a good-looking thumbnail is easy. I’m looking for people who deeply understand the psychology behind what makes players click and can consistently drive insane CTR.
+
+DM me your portfolio + past CTR results.
+```
+
+### Rank 8 · @F1nn_2010
+
+- Author: @F1nn_2010
+- Link: https://x.com/F1nn_2010/status/2138733431341166954
+- Date (ICT): 2027-01-01 03:26 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 0
+- Topics: competitors & launches, social gaming & feeds, monetization & creator economy
+
+#### Full post text
+
+```text
+my 2026 wrapped:
+
+- started posting on x
+- built odyssey games with @jakub7524, a free browser games site that now has about 80,000 monthly active users
+- co-founded yetithumbs, an ai thumbnail tool for roblox and fortnite creators
+- got it to 97 creators, and it's now up for sale
+- launched notelet for students
+- launched https://t.co/mjh84JV65o, a cloud workspace that runs coding agents like claude code and codex on your own github repo
+- released veltor bots two days later
+- passed 100 followers on here
+```
+
+### Rank 9 · @samsom32450
+
+- Author: @samsom32450
+- Link: https://x.com/samsom32450/status/2138574654365372575
+- Date (ICT): 2026-12-31 16:55 ICT
+- Likes: 12
+- Reposts: 2
+- Bookmarks: 4
+- Topics: image-to-3D avatars, competitors & launches
+
+#### Full post text
+
+```text
+A SINGLE ANIME ILLUSTRATION CAN BECOME A FULLY RIGGED 3D CHARACTER.
+
+Charakuru 2.0 automates the journey from a 2D character design to an animated 3D avatar.
+
+Create the model, add bones, rig the character, set up expressions and export it as VRM.
+
+MEET CHARAKURU 2.0. https://t.co/JfFYYSK9zy
+```
+
+### Rank 10 · @TanayMahaj7
+
+- Author: @TanayMahaj7
+- Link: https://x.com/TanayMahaj7/status/2138531729086554554
+- Date (ICT): 2026-12-31 14:04 ICT
+- Likes: 5
+- Reposts: 0
+- Bookmarks: 0
+- Topics: social gaming & feeds, AI game generation
+
+#### Full post text
+
+```text
+hey @supan5 so instead of just sending a resume, I built a tiny version of your content engine loop for @dubdub_app 
+
+It turns movie buzz into swipe games, checks them, then makes the next round. Stats are sample data for now.
+
+Would love to contribute and know your thoughts https://t.co/ILuVTwWBig https://t.co/81F3cI27l5
+```
 
 ## 2026-12-31
 

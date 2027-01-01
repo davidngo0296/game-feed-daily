@@ -1,6 +1,154 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "posts": [
+        {
+          "rank": 1,
+          "author": "@dhruvalgolakiya",
+          "url": "https://x.com/dhruvalgolakiya/status/2138645918861668392",
+          "date": "2026-12-31 21:38 ICT",
+          "likes": 448,
+          "reposts": 27,
+          "bookmarks": 606,
+          "topics": [
+            "image-to-3D avatars",
+            "web & mobile 3D engines"
+          ],
+          "text": "these 667 outfits don't exist\n\nno image-to-3d. no scans. every stitch is code, and the cloth physics is real\n\nevery model is downloadable and importable https://t.co/fAaD6HcUdN"
+        },
+        {
+          "rank": 2,
+          "author": "@xenovacom",
+          "url": "https://x.com/xenovacom/status/2138671536362168685",
+          "date": "2026-12-31 23:20 ICT",
+          "likes": 91,
+          "reposts": 10,
+          "bookmarks": 69,
+          "topics": [
+            "image-to-3D avatars",
+            "web & mobile 3D engines",
+            "competitors & launches"
+          ],
+          "text": "Apple just released FLiTo, a fast one-step image-to-3D model! 🤯 It can even run 100% locally in your browser on WebGPU, powered by 🤗 Diffusers.js!\n\nPick a photo, generate a 3D Gaussian splat, then export to .ply, .spz, .png or .mp4. No server required!\n\nTry it yourself! 👇 https://t.co/rYwlgn74SK"
+        },
+        {
+          "rank": 3,
+          "author": "@MattBruenig",
+          "url": "https://x.com/MattBruenig/status/2138720870327546255",
+          "date": "2027-01-01 02:36 ICT",
+          "likes": 197,
+          "reposts": 2,
+          "bookmarks": 29,
+          "topics": [
+            "AI game generation",
+            "monetization & creator economy"
+          ],
+          "text": "Recreating a bunch of tablet/phone games for my kids to make them all offline-playable and no in-game purchases or other spam type nonsense. Single prompt on this one. Opus 5.6 working with an Astra 6.3 reviewer. https://t.co/immUsJY5M2"
+        },
+        {
+          "rank": 4,
+          "author": "@RoundtableSpace",
+          "url": "https://x.com/RoundtableSpace/status/2138715564617224340",
+          "date": "2027-01-01 02:15 ICT",
+          "likes": 60,
+          "reposts": 2,
+          "bookmarks": 68,
+          "topics": [
+            "AI game generation",
+            "web & mobile 3D engines"
+          ],
+          "text": "Stop letting AI build your game from zero. These 20 free repos already did the hard part.\n\nMAKE IT LOOK GOOD\n\n1. Postprocessing: movie-style light and blur\nhttps://t.co/KiI9HlqKvf\n\n2. LYGIA: water, light and materials\nhttps://t.co/ux4gRnZPG0\n\n3. 00GameDevs VFX: explosions, lightning and magic\nhttps://t.co/Z8U84q5wTL\n\n4. WebGL Fluid Simulation: moving smoke and liquid\nhttps://t.co/xJFCTeXxPH\n\nBUILD THE WORLD\n\n5. WaveFunctionCollapse: makes maps for you\nhttps://t.co/v2P00eFfRA\n\n6. EZ-Tree: trees and forests\nhttps://t.co/QP8wekM1p7\n\n7. Procedural Terrains: mountains and land\nhttps://t.co/mpWF3sxTVG\n\n8. Spark: real places as 3D scenes\nhttps://t.co/CCUWh38yVW\n\nPICK YOUR ENGINE\n\n9. Three.js: 3D in the browser\nhttps://t.co/Z5S4oD6Wag\n\n10. Babylon.js: a full 3D engine\nhttps://t.co/E6wqDC7zBv\n\n11. PlayCanvas: web games for any device\nhttps://t.co/2J3XtsXf5H\n\n12. LittleJS: small 2D games\nhttps://t.co/wu0VBzLZoC\n\n13. Q1K3: a tiny shooter to learn from\nhttps://t.co/xOAPFlxFuK\n\nMAKE IT FEEL GOOD\n\n14. Rapier: crashes, gravity and physics\nhttps://t.co/bE7dyOicW5\n\n15. Camera Controls: smooth camera\nhttps://t.co/5ZqWneuoaN\n\n16. ZzFX: shots, jumps and explosions\nhttps://t.co/ZJKJ5OXe6l\n\n17. Anime.js: health bars and menus that move\nhttps://t.co/xx6sTiycWX\n\n18. nipplejs: a joystick for phones\nhttps://t.co/11oF0SkRxS\n\nSHARE IT\n\n19. Trystero: multiplayer without a server\nhttps://t.co/dvHZ9zJlnX\n\n20. vite-plugin-singlefile: your whole game in one file\nhttps://t.co/aPsSB2N0Fb\n\nTell Claude which ones to use before it writes any code.\n\nBOOKMARK THIS"
+        },
+        {
+          "rank": 5,
+          "author": "@broderickhigby",
+          "url": "https://x.com/broderickhigby/status/2138437954804818228",
+          "date": "2026-12-31 07:51 ICT",
+          "likes": 54,
+          "reposts": 2,
+          "bookmarks": 39,
+          "topics": [
+            "AI game generation",
+            "viral distribution"
+          ],
+          "text": "An actual super-fun vibe-coded game. Gameplay is like Star Wars Battlefront or Battlefield 3, legit enjoyable! https://t.co/ucpJw9zbao"
+        },
+        {
+          "rank": 6,
+          "author": "@Midnight_Captl",
+          "url": "https://x.com/Midnight_Captl/status/2138732107061178590",
+          "date": "2027-01-01 03:20 ICT",
+          "likes": 10,
+          "reposts": 0,
+          "bookmarks": 1,
+          "topics": [
+            "AI game generation",
+            "viral distribution"
+          ],
+          "text": "@tszzl @thsottiaux you guys should be all over this. \n\n@Asmongold is about to bring AI game creation to an enormous audience. @OpenAI should try to get involved as a support function to help it blow up even more https://t.co/Rvz0glgN4T https://t.co/3SW7SGDFSq"
+        },
+        {
+          "rank": 7,
+          "author": "@Larroy77",
+          "url": "https://x.com/Larroy77/status/2138668128926044545",
+          "date": "2026-12-31 23:06 ICT",
+          "likes": 24,
+          "reposts": 1,
+          "bookmarks": 3,
+          "topics": [
+            "UGC & remixing",
+            "monetization & creator economy",
+            "viral distribution"
+          ],
+          "text": "Looking to hire top Roblox thumbnail artists for Fortnite (UEFN).\n\nWilling to pay 2x your normal rate.\n\nWith AI, making a good-looking thumbnail is easy. I’m looking for people who deeply understand the psychology behind what makes players click and can consistently drive insane CTR.\n\nDM me your portfolio + past CTR results."
+        },
+        {
+          "rank": 8,
+          "author": "@F1nn_2010",
+          "url": "https://x.com/F1nn_2010/status/2138733431341166954",
+          "date": "2027-01-01 03:26 ICT",
+          "likes": 1,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "competitors & launches",
+            "social gaming & feeds",
+            "monetization & creator economy"
+          ],
+          "text": "my 2026 wrapped:\n\n- started posting on x\n- built odyssey games with @jakub7524, a free browser games site that now has about 80,000 monthly active users\n- co-founded yetithumbs, an ai thumbnail tool for roblox and fortnite creators\n- got it to 97 creators, and it's now up for sale\n- launched notelet for students\n- launched https://t.co/mjh84JV65o, a cloud workspace that runs coding agents like claude code and codex on your own github repo\n- released veltor bots two days later\n- passed 100 followers on here"
+        },
+        {
+          "rank": 9,
+          "author": "@samsom32450",
+          "url": "https://x.com/samsom32450/status/2138574654365372575",
+          "date": "2026-12-31 16:55 ICT",
+          "likes": 12,
+          "reposts": 2,
+          "bookmarks": 4,
+          "topics": [
+            "image-to-3D avatars",
+            "competitors & launches"
+          ],
+          "text": "A SINGLE ANIME ILLUSTRATION CAN BECOME A FULLY RIGGED 3D CHARACTER.\n\nCharakuru 2.0 automates the journey from a 2D character design to an animated 3D avatar.\n\nCreate the model, add bones, rig the character, set up expressions and export it as VRM.\n\nMEET CHARAKURU 2.0. https://t.co/JfFYYSK9zy"
+        },
+        {
+          "rank": 10,
+          "author": "@TanayMahaj7",
+          "url": "https://x.com/TanayMahaj7/status/2138531729086554554",
+          "date": "2026-12-31 14:04 ICT",
+          "likes": 5,
+          "reposts": 0,
+          "bookmarks": 0,
+          "topics": [
+            "social gaming & feeds",
+            "AI game generation"
+          ],
+          "text": "hey @supan5 so instead of just sending a resume, I built a tiny version of your content engine loop for @dubdub_app \n\nIt turns movie buzz into swipe games, checks them, then makes the next round. Stats are sample data for now.\n\nWould love to contribute and know your thoughts https://t.co/ILuVTwWBig https://t.co/81F3cI27l5"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "posts": [
         {
