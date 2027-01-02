@@ -415,6 +415,8 @@ a:focus-visible, select:focus-visible {
   .post, .panel { box-shadow: none; }
 }
 
+    html.js[data-day="2027-01-02"] .day-panel { display: none; }
+    html.js[data-day="2027-01-02"] #day-2027-01-02 { display: block; }
     html.js[data-day="2027-01-01"] .day-panel { display: none; }
     html.js[data-day="2027-01-01"] #day-2027-01-01 { display: block; }
     html.js[data-day="2026-12-31"] .day-panel { display: none; }
@@ -446,17 +448,19 @@ a:focus-visible, select:focus-visible {
             <div class="picker">
               <label for="day-picker">Select a day</label>
               <select id="day-picker">
-              <option value="2027-01-01" selected>2027-01-01 · 10 posts</option>
+              <option value="2027-01-02" selected>2027-01-02 · 10 posts</option>
+              <option value="2027-01-01">2027-01-01 · 10 posts</option>
               <option value="2026-12-31">2026-12-31 · 10 posts</option>
               </select>
             </div>
           <nav class="day-nav" aria-label="Archived days">
             <ul>
-            <li><a href="#day-2027-01-01" data-day-link="2027-01-01" aria-current="date">2027-01-01 · 10 posts</a></li>
+            <li><a href="#day-2027-01-02" data-day-link="2027-01-02" aria-current="date">2027-01-02 · 10 posts</a></li>
+            <li><a href="#day-2027-01-01" data-day-link="2027-01-01">2027-01-01 · 10 posts</a></li>
             <li><a href="#day-2026-12-31" data-day-link="2026-12-31">2026-12-31 · 10 posts</a></li>
             </ul>
           </nav>
-        <p class="legend">2 days archived.</p>
+        <p class="legend">3 days archived.</p>
       </section>
       <section class="panel" aria-labelledby="cal-heading">
         <h2 id="cal-heading">Calendar</h2>
@@ -466,7 +470,7 @@ a:focus-visible, select:focus-visible {
               <tr><th scope="col"><abbr title="Sunday">Su</abbr></th><th scope="col"><abbr title="Monday">Mo</abbr></th><th scope="col"><abbr title="Tuesday">Tu</abbr></th><th scope="col"><abbr title="Wednesday">We</abbr></th><th scope="col"><abbr title="Thursday">Th</abbr></th><th scope="col"><abbr title="Friday">Fr</abbr></th><th scope="col"><abbr title="Saturday">Sa</abbr></th></tr>
             </thead>
             <tbody>
-              <tr><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td><a class="cal-day has-posts" href="#day-2027-01-01" data-day-link="2027-01-01" aria-current="date" aria-label="January 1, 2027, has a top 10 list">1</a></td><td><span class="cal-day">2</span></td></tr>
+              <tr><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td class="is-out"></td><td><a class="cal-day has-posts" href="#day-2027-01-01" data-day-link="2027-01-01" aria-label="January 1, 2027, has a top 10 list">1</a></td><td><a class="cal-day has-posts" href="#day-2027-01-02" data-day-link="2027-01-02" aria-current="date" aria-label="January 2, 2027, has a top 10 list">2</a></td></tr>
               <tr><td><span class="cal-day">3</span></td><td><span class="cal-day">4</span></td><td><span class="cal-day">5</span></td><td><span class="cal-day">6</span></td><td><span class="cal-day">7</span></td><td><span class="cal-day">8</span></td><td><span class="cal-day">9</span></td></tr>
               <tr><td><span class="cal-day">10</span></td><td><span class="cal-day">11</span></td><td><span class="cal-day">12</span></td><td><span class="cal-day">13</span></td><td><span class="cal-day">14</span></td><td><span class="cal-day">15</span></td><td><span class="cal-day">16</span></td></tr>
               <tr><td><span class="cal-day">17</span></td><td><span class="cal-day">18</span></td><td><span class="cal-day">19</span></td><td><span class="cal-day">20</span></td><td><span class="cal-day">21</span></td><td><span class="cal-day">22</span></td><td><span class="cal-day">23</span></td></tr>
@@ -497,7 +501,305 @@ a:focus-visible, select:focus-visible {
         </style>
         <p class="noscript-note">Every archived day is expanded below, newest first, with the full text of each post.</p>
       </noscript>
-        <section class="day-panel is-selected" id="day-2027-01-01" data-date="2027-01-01">
+        <section class="day-panel is-selected" id="day-2027-01-02" data-date="2027-01-02">
+          <header class="day-header">
+            <h2><time datetime="2027-01-02">2027-01-02</time></h2>
+            <p class="day-count">10 posts</p>
+            <p class="day-files"><a href="days/2027-01-02.html">Day page</a><a href="days/2027-01-02.md">Day markdown</a></p>
+          </header>
+          <div class="post-list">
+        <article class="post" id="post-2027-01-02-rank-1" data-rank="1" data-author="@NiteGamesLab" data-likes="261" data-reposts="4" data-bookmarks="145">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">1</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/NiteGamesLab/status/2138917102706974796">@NiteGamesLab</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T15:35:00+07:00">2027-01-01 15:35 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/NiteGamesLab/status/2138917102706974796">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/NiteGamesLab/status/2138917102706974796">https://x.com/NiteGamesLab/status/2138917102706974796</a></p>
+          <ul class="metrics">
+            <li><strong>261</strong> likes</li>
+            <li><strong>4</strong> reposts</li>
+            <li><strong>145</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>viral distribution</li>
+            <li>UGC &amp; remixing</li>
+            <li>monetization &amp; creator economy</li>
+          </ul>
+          <div class="post-text">2026 was our biggest year yet! 🥳🚀
+
+• 120+ games
+• 600,000,000+ visits
+• 40,866 peak CCU on one game
+• 23+ games past 1K CCU
+
+This was just the warm up. 2027, let's go! 🔥
+
+#Roblox #RobloxDev #RobloxDevs https://t.co/hKpHOKZl8U</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-2" data-rank="2" data-author="@Flickmoth" data-likes="1" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">2</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Flickmoth/status/2139146738569253269">@Flickmoth</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-02T06:48:00+07:00">2027-01-02 06:48 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Flickmoth/status/2139146738569253269">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Flickmoth/status/2139146738569253269">https://x.com/Flickmoth/status/2139146738569253269</a></p>
+          <ul class="metrics">
+            <li><strong>1</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors &amp; launches</li>
+            <li>social gaming &amp; feeds</li>
+          </ul>
+          <div class="post-text">Your feed is playable. 🦋
+
+Swipe through games and 3D experiences. Tap the controller to play, then tap the stack to swipe again. Try it sideways, too.
+
+Vibe-coded a game? Paste your link, preview it and publish for free.
+
+https://t.co/vq6sHnecMt https://t.co/yR5lonPKQO</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-3" data-rank="3" data-author="@JoshLu" data-likes="43" data-reposts="1" data-bookmarks="9">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">3</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/JoshLu/status/2139032040578404513">@JoshLu</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T23:12:00+07:00">2027-01-01 23:12 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/JoshLu/status/2139032040578404513">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/JoshLu/status/2139032040578404513">https://x.com/JoshLu/status/2139032040578404513</a></p>
+          <ul class="metrics">
+            <li><strong>43</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>9</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>social gaming &amp; feeds</li>
+            <li>AI game generation</li>
+            <li>viral distribution</li>
+          </ul>
+          <div class="post-text">Pretty cool to see my timeline slowly turn into playable buzzfeed over the last few months. But more interesting is that im watching some of these vibe coded game makers evolve into game devs in real time. There are some I’m tracking (looking at you @PLAYQBDIMES) who are shipping</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-4" data-rank="4" data-author="@webdevcody" data-likes="60" data-reposts="0" data-bookmarks="5">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">4</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/webdevcody/status/2138907340522819655">@webdevcody</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T14:57:00+07:00">2027-01-01 14:57 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/webdevcody/status/2138907340522819655">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/webdevcody/status/2138907340522819655">https://x.com/webdevcody/status/2138907340522819655</a></p>
+          <ul class="metrics">
+            <li><strong>60</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>5</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>monetization &amp; creator economy</li>
+            <li>AI game generation</li>
+          </ul>
+          <div class="post-text">Dead Swell, the game I've been building, has earned $129.87 so far.
+
+It took me about a week of prompting and playtesting to get it where it is today. If it hits $200, I'll be happy just to cover my Claude Max subscription.
+
+So yes, you can make money with a vibe-coded game.
+
+But https://t.co/Cvq0O7M5PT</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-5" data-rank="5" data-author="@Bingeljell" data-likes="47" data-reposts="5" data-bookmarks="35">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">5</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/Bingeljell/status/2139006343872950559">@Bingeljell</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T21:30:00+07:00">2027-01-01 21:30 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/Bingeljell/status/2139006343872950559">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/Bingeljell/status/2139006343872950559">https://x.com/Bingeljell/status/2139006343872950559</a></p>
+          <ul class="metrics">
+            <li><strong>47</strong> likes</li>
+            <li><strong>5</strong> reposts</li>
+            <li><strong>35</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>image-to-3D avatars</li>
+            <li>competitors &amp; launches</li>
+          </ul>
+          <div class="post-text">What a lovely new year gift - good guys @Microsoft are working on the release of Trellis3 - Image to 3D - with some new features https://t.co/EzlB1jboyh:
+
+The headline for me: real 3D inpainting and out-painting - change a feature or add new features in 3D without regenerating the entire mesh. All this is going to be open sourced! Whaaaa?! 
+
+You can literally mask a region of a 3D mesh and swap a window for a door on a house, replace a character’s head, or fix fused fingers - without touching the rest of the geometry.
+
+What I’m looking forward to once the weights drop: 
+
+• 3D inpainting &amp; outpainting (extend a building into a street) 
+
+• Up to 8 mixed reference images + text in one go 
+
+• Targeted detail boosts up to 4096³ 
+
+• Full scenes &amp; part splitting, built for AI agents
+
+Can’t wait to plug this straight into our Shape &gt; Paint &gt; Retopo &gt; Rig pipeline at AssetFurnace the day checkpoints land. So stay tuned... 
+
+Thanks to @Stefan_3D_AI for spotting it so early. A must follow for anything in 3D!</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-6" data-rank="6" data-author="@deweytn" data-likes="8" data-reposts="0" data-bookmarks="1">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">6</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/deweytn/status/2139118103892046000">@deweytn</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-02T04:54:00+07:00">2027-01-02 04:54 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/deweytn/status/2139118103892046000">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/deweytn/status/2139118103892046000">https://x.com/deweytn/status/2139118103892046000</a></p>
+          <ul class="metrics">
+            <li><strong>8</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>1</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>image-to-3D avatars</li>
+            <li>web &amp; mobile 3D engines</li>
+          </ul>
+          <div class="post-text">apple’s new image-to-3d model (flito) is now running straight inside a browser tab on webgpu using diffusers.js
+
+no python setup, no cloud gpu bill, no server at all. you drop in a single photo (like a rubber duck in headphones or a vintage phone), wait for it to build a 3d gaussian splat locally on your own gpu, and spin it around
+
+once it’s done you can export straight from the page as:
+
+• .ply (raw 3d splat)
+
+• .spz (compressed splat)
+
+• .png (picture)
+
+• .mp4 (video)
+
+running real image-to-3d models client-side via webgpu is wild. makes embedding 3d tools in normal web apps way cheaper since users bring their own compute
+
+demo, model, and diffusers.js links in the reply below</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-7" data-rank="7" data-author="@TheMindOfHY" data-likes="472" data-reposts="14" data-bookmarks="220">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">7</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/TheMindOfHY/status/2138969803008114714">@TheMindOfHY</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T19:05:00+07:00">2027-01-01 19:05 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/TheMindOfHY/status/2138969803008114714">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/TheMindOfHY/status/2138969803008114714">https://x.com/TheMindOfHY/status/2138969803008114714</a></p>
+          <ul class="metrics">
+            <li><strong>472</strong> likes</li>
+            <li><strong>14</strong> reposts</li>
+            <li><strong>220</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>viral distribution</li>
+            <li>AI game generation</li>
+          </ul>
+          <div class="post-text">Soulja Boy gives a brutal response to one of his 87 viewers clowning his vibe coded game. https://t.co/8IYJn4ooMi</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-8" data-rank="8" data-author="@KahliefAdams" data-likes="12" data-reposts="1" data-bookmarks="2">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">8</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/KahliefAdams/status/2139106312093098463">@KahliefAdams</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-02T04:07:00+07:00">2027-01-02 04:07 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/KahliefAdams/status/2139106312093098463">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/KahliefAdams/status/2139106312093098463">https://x.com/KahliefAdams/status/2139106312093098463</a></p>
+          <ul class="metrics">
+            <li><strong>12</strong> likes</li>
+            <li><strong>1</strong> reposts</li>
+            <li><strong>2</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>UGC &amp; remixing</li>
+            <li>competitors &amp; launches</li>
+            <li>monetization &amp; creator economy</li>
+          </ul>
+          <div class="post-text">Seeing the hard Ai push by Xbox makes me wonder if they will ever try to make some Roblox-esque UGC play. Gamers get to “develop” games, potentially monetize them, Xbox makes money on the backend after taking a cut. 
+
+On platform game creation &amp; publishing for normies.</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-9" data-rank="9" data-author="@KTVOTV" data-likes="0" data-reposts="0" data-bookmarks="0">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">9</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/KTVOTV/status/2139059086855704841">@KTVOTV</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-02T01:00:00+07:00">2027-01-02 01:00 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/KTVOTV/status/2139059086855704841">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/KTVOTV/status/2139059086855704841">https://x.com/KTVOTV/status/2139059086855704841</a></p>
+          <ul class="metrics">
+            <li><strong>0</strong> likes</li>
+            <li><strong>0</strong> reposts</li>
+            <li><strong>0</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>competitors &amp; launches</li>
+            <li>UGC &amp; remixing</li>
+          </ul>
+          <div class="post-text">Iowa attorney general announces $20 million settlement with Roblox over child safety concerns
+https://t.co/U43UDZvwLf
+#KTVONews</div>
+        </article>
+        <article class="post" id="post-2027-01-02-rank-10" data-rank="10" data-author="@HowToPrompt__" data-likes="16" data-reposts="2" data-bookmarks="14">
+          <header class="post-head">
+            <p class="rank"><span class="rank-label">Rank</span> <span class="rank-num">10</span></p>
+            <div class="post-who">
+              <h3 class="author"><a href="https://x.com/HowToPrompt__/status/2138990232565657754">@HowToPrompt__</a></h3>
+              <p class="posted">Posted <time datetime="2027-01-01T20:26:00+07:00">2027-01-01 20:26 ICT</time></p>
+            </div>
+            <a class="x-link" href="https://x.com/HowToPrompt__/status/2138990232565657754">Open on X</a>
+          </header>
+          <p class="permalink"><a href="https://x.com/HowToPrompt__/status/2138990232565657754">https://x.com/HowToPrompt__/status/2138990232565657754</a></p>
+          <ul class="metrics">
+            <li><strong>16</strong> likes</li>
+            <li><strong>2</strong> reposts</li>
+            <li><strong>14</strong> bookmarks</li>
+          </ul>
+          <p class="topic-label">Topics</p>
+          <ul class="topics">
+            <li>web &amp; mobile 3D engines</li>
+          </ul>
+          <div class="post-text">wait what..
+
+someone shipped a full 3D Gaussian Splatting renderer that runs entirely in the browser.
+
+it's called Gaussian Splat Lite.
+
+WebGPU + WebGL2. streams huge scenes as you move the camera. converts PLY files into streamable scenes right in your browser
+
+no plugins. no https://t.co/cOfBW3VJGx</div>
+        </article>
+          </div>
+        </section>
+        <section class="day-panel" id="day-2027-01-01" data-date="2027-01-01">
           <header class="day-header">
             <h2><time datetime="2027-01-01">2027-01-01</time></h2>
             <p class="day-count">10 posts</p>
