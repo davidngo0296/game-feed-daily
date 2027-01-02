@@ -10,8 +10,242 @@ Newest day first. Each fenced block is the original post text, verbatim. The new
 
 ## Days
 
+- [2027-01-02](#2027-01-02)
 - [2027-01-01](#2027-01-01)
 - [2026-12-31](#2026-12-31)
+
+## 2027-01-02
+
+- HTML: https://davidngo0296.github.io/game-feed-daily/days/2027-01-02.html
+- Markdown: https://davidngo0296.github.io/game-feed-daily/days/2027-01-02.md
+- Posts: 10
+
+### Rank 1 · @NiteGamesLab
+
+- Author: @NiteGamesLab
+- Link: https://x.com/NiteGamesLab/status/2138917102706974796
+- Date (ICT): 2027-01-01 15:35 ICT
+- Likes: 261
+- Reposts: 4
+- Bookmarks: 145
+- Topics: viral distribution, UGC & remixing, monetization & creator economy
+
+#### Full post text
+
+```text
+2026 was our biggest year yet! 🥳🚀
+
+• 120+ games
+• 600,000,000+ visits
+• 40,866 peak CCU on one game
+• 23+ games past 1K CCU
+
+This was just the warm up. 2027, let's go! 🔥
+
+#Roblox #RobloxDev #RobloxDevs https://t.co/hKpHOKZl8U
+```
+
+### Rank 2 · @Flickmoth
+
+- Author: @Flickmoth
+- Link: https://x.com/Flickmoth/status/2139146738569253269
+- Date (ICT): 2027-01-02 06:48 ICT
+- Likes: 1
+- Reposts: 0
+- Bookmarks: 0
+- Topics: competitors & launches, social gaming & feeds
+
+#### Full post text
+
+```text
+Your feed is playable. 🦋
+
+Swipe through games and 3D experiences. Tap the controller to play, then tap the stack to swipe again. Try it sideways, too.
+
+Vibe-coded a game? Paste your link, preview it and publish for free.
+
+https://t.co/vq6sHnecMt https://t.co/yR5lonPKQO
+```
+
+### Rank 3 · @JoshLu
+
+- Author: @JoshLu
+- Link: https://x.com/JoshLu/status/2139032040578404513
+- Date (ICT): 2027-01-01 23:12 ICT
+- Likes: 43
+- Reposts: 1
+- Bookmarks: 9
+- Topics: social gaming & feeds, AI game generation, viral distribution
+
+#### Full post text
+
+```text
+Pretty cool to see my timeline slowly turn into playable buzzfeed over the last few months. But more interesting is that im watching some of these vibe coded game makers evolve into game devs in real time. There are some I’m tracking (looking at you @PLAYQBDIMES) who are shipping
+```
+
+### Rank 4 · @webdevcody
+
+- Author: @webdevcody
+- Link: https://x.com/webdevcody/status/2138907340522819655
+- Date (ICT): 2027-01-01 14:57 ICT
+- Likes: 60
+- Reposts: 0
+- Bookmarks: 5
+- Topics: monetization & creator economy, AI game generation
+
+#### Full post text
+
+```text
+Dead Swell, the game I've been building, has earned $129.87 so far.
+
+It took me about a week of prompting and playtesting to get it where it is today. If it hits $200, I'll be happy just to cover my Claude Max subscription.
+
+So yes, you can make money with a vibe-coded game.
+
+But https://t.co/Cvq0O7M5PT
+```
+
+### Rank 5 · @Bingeljell
+
+- Author: @Bingeljell
+- Link: https://x.com/Bingeljell/status/2139006343872950559
+- Date (ICT): 2027-01-01 21:30 ICT
+- Likes: 47
+- Reposts: 5
+- Bookmarks: 35
+- Topics: image-to-3D avatars, competitors & launches
+
+#### Full post text
+
+```text
+What a lovely new year gift - good guys @Microsoft are working on the release of Trellis3 - Image to 3D - with some new features https://t.co/EzlB1jboyh:
+
+The headline for me: real 3D inpainting and out-painting - change a feature or add new features in 3D without regenerating the entire mesh. All this is going to be open sourced! Whaaaa?! 
+
+You can literally mask a region of a 3D mesh and swap a window for a door on a house, replace a character’s head, or fix fused fingers - without touching the rest of the geometry.
+
+What I’m looking forward to once the weights drop: 
+
+• 3D inpainting & outpainting (extend a building into a street) 
+
+• Up to 8 mixed reference images + text in one go 
+
+• Targeted detail boosts up to 4096³ 
+
+• Full scenes & part splitting, built for AI agents
+
+Can’t wait to plug this straight into our Shape > Paint > Retopo > Rig pipeline at AssetFurnace the day checkpoints land. So stay tuned... 
+
+Thanks to @Stefan_3D_AI for spotting it so early. A must follow for anything in 3D!
+```
+
+### Rank 6 · @deweytn
+
+- Author: @deweytn
+- Link: https://x.com/deweytn/status/2139118103892046000
+- Date (ICT): 2027-01-02 04:54 ICT
+- Likes: 8
+- Reposts: 0
+- Bookmarks: 1
+- Topics: image-to-3D avatars, web & mobile 3D engines
+
+#### Full post text
+
+```text
+apple’s new image-to-3d model (flito) is now running straight inside a browser tab on webgpu using diffusers.js
+
+no python setup, no cloud gpu bill, no server at all. you drop in a single photo (like a rubber duck in headphones or a vintage phone), wait for it to build a 3d gaussian splat locally on your own gpu, and spin it around
+
+once it’s done you can export straight from the page as:
+
+• .ply (raw 3d splat)
+
+• .spz (compressed splat)
+
+• .png (picture)
+
+• .mp4 (video)
+
+running real image-to-3d models client-side via webgpu is wild. makes embedding 3d tools in normal web apps way cheaper since users bring their own compute
+
+demo, model, and diffusers.js links in the reply below
+```
+
+### Rank 7 · @TheMindOfHY
+
+- Author: @TheMindOfHY
+- Link: https://x.com/TheMindOfHY/status/2138969803008114714
+- Date (ICT): 2027-01-01 19:05 ICT
+- Likes: 472
+- Reposts: 14
+- Bookmarks: 220
+- Topics: viral distribution, AI game generation
+
+#### Full post text
+
+```text
+Soulja Boy gives a brutal response to one of his 87 viewers clowning his vibe coded game. https://t.co/8IYJn4ooMi
+```
+
+### Rank 8 · @KahliefAdams
+
+- Author: @KahliefAdams
+- Link: https://x.com/KahliefAdams/status/2139106312093098463
+- Date (ICT): 2027-01-02 04:07 ICT
+- Likes: 12
+- Reposts: 1
+- Bookmarks: 2
+- Topics: UGC & remixing, competitors & launches, monetization & creator economy
+
+#### Full post text
+
+```text
+Seeing the hard Ai push by Xbox makes me wonder if they will ever try to make some Roblox-esque UGC play. Gamers get to “develop” games, potentially monetize them, Xbox makes money on the backend after taking a cut. 
+
+On platform game creation & publishing for normies.
+```
+
+### Rank 9 · @KTVOTV
+
+- Author: @KTVOTV
+- Link: https://x.com/KTVOTV/status/2139059086855704841
+- Date (ICT): 2027-01-02 01:00 ICT
+- Likes: 0
+- Reposts: 0
+- Bookmarks: 0
+- Topics: competitors & launches, UGC & remixing
+
+#### Full post text
+
+```text
+Iowa attorney general announces $20 million settlement with Roblox over child safety concerns
+https://t.co/U43UDZvwLf
+#KTVONews
+```
+
+### Rank 10 · @HowToPrompt__
+
+- Author: @HowToPrompt__
+- Link: https://x.com/HowToPrompt__/status/2138990232565657754
+- Date (ICT): 2027-01-01 20:26 ICT
+- Likes: 16
+- Reposts: 2
+- Bookmarks: 14
+- Topics: web & mobile 3D engines
+
+#### Full post text
+
+```text
+wait what..
+
+someone shipped a full 3D Gaussian Splatting renderer that runs entirely in the browser.
+
+it's called Gaussian Splat Lite.
+
+WebGPU + WebGL2. streams huge scenes as you move the camera. converts PLY files into streamable scenes right in your browser
+
+no plugins. no https://t.co/cOfBW3VJGx
+```
 
 ## 2027-01-01
 
